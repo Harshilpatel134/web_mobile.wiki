@@ -4,9 +4,14 @@
 
 <br>
 my class id: 32
+<br>
 name: Harshil Patel
 <br>
-
+## goal
+Implement the Drag and Drop, Zoomable, Panning, Collapsible Tree with auto-sizing
+<br>
+## implemntation
+i have used dndTree.js file to achieve the ICE goal and also modified the data the get proper output.
 # tree loaded
 
 ![](https://github.com/Harshilpatel134/web_mobile/blob/master/ICE%206/Document/new1.PNG)
