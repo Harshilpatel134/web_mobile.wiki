@@ -2,8 +2,9 @@
 [Document](https://github.com/Harshilpatel134/web_mobile/tree/master/LAB%201-mobile/Document)
 <br>
 [Scource](https://github.com/Harshilpatel134/web_mobile/tree/master/LAB%201-mobile/Scource/signin)
-***
-i have made a video for better understanding of my work and i have uploaded it to youtube [video](https://www.youtube.com/watch?v=MdgRsN26NLY&feature=youtu.be)
+<br>
+Name: Harshil patel <br>
+id:32 <br>
 
 ***
 In lab 1 i have created a android app which have three page(activity) 
