@@ -3,6 +3,9 @@
 <br>
 [Scource](https://github.com/Harshilpatel134/web_mobile/tree/master/LAB%202-Mobile/Scource)
 <br>
+Name: Harshil patel
+<br>
+id: 32
 # TASK
 1. create an application which count number of step using accelerometer sensor of android.
 2. create an app that  recognizes the facial features using camera.
